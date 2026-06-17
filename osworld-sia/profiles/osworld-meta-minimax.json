@@ -1,0 +1,7 @@
+{
+  "profile_id": "osworld-meta-minimax",
+  "name": "OSWorld harness-improvement agent (MiniMax M3 via OpenRouter)",
+  "agent_impl": "pydantic-ai",
+  "model": "minimax/minimax-m3",
+  "provider_id": "openrouter"
+}

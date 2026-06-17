@@ -1,0 +1,6 @@
+[submodule "osworld-pointer"]
+	path = osworld-pointer
+	url = https://github.com/philippemallette/sia-pointer.git
+[submodule "sia"]
+	path = sia
+	url = https://github.com/hexo-ai/sia

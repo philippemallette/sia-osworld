@@ -1,0 +1,7 @@
+{
+  "profile_id": "osworld-meta-kimi",
+  "name": "OSWorld harness-improvement agent (Kimi K2.7 Code via OpenRouter)",
+  "agent_impl": "pydantic-ai",
+  "model": "moonshotai/kimi-k2.7-code",
+  "provider_id": "openrouter"
+}

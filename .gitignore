@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# iCloud / sync conflict duplicates (e.g. "main 2.py", ".gitkeep 2")
+* 2
+* 2.*

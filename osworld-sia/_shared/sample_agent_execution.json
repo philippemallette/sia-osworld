@@ -1,0 +1,37 @@
+{
+  "domain": "os",
+  "task_id": "EXAMPLE-0000-illustrative-trajectory",
+  "instruction": "I wrongly deleted a poster from my Desktop. Could you recover it from the Trash?",
+  "score": 1.0,
+  "passed": true,
+  "steps": [
+    {
+      "step": 1,
+      "action": "pyautogui.doubleClick(960, 540)",
+      "response": "[planner] Milestones: (1) open the Trash, (2) find the poster file, (3) restore it to the Desktop, (4) confirm it is back on disk.",
+      "reward": 0,
+      "done": false
+    },
+    {
+      "step": 2,
+      "action": "pyautogui.click(120, 80)",
+      "response": "[executor] Opening the Files app and navigating to Trash to locate the deleted poster.",
+      "reward": 0,
+      "done": false
+    },
+    {
+      "step": 3,
+      "action": "pyautogui.rightClick(420, 300)",
+      "response": "[executor] Right-clicking the poster in Trash to choose 'Restore'.",
+      "reward": 0,
+      "done": false
+    },
+    {
+      "step": 4,
+      "action": "DONE",
+      "response": "[verifier] Confirmed the file now exists on the Desktop via the file manager and a shell check. Task complete.",
+      "reward": 1,
+      "done": true
+    }
+  ]
+}

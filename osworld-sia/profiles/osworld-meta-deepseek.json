@@ -1,0 +1,7 @@
+{
+  "profile_id": "osworld-meta-deepseek",
+  "name": "OSWorld harness-improvement agent (DeepSeek V4 Pro via OpenRouter)",
+  "agent_impl": "pydantic-ai",
+  "model": "deepseek/deepseek-v4-pro",
+  "provider_id": "openrouter"
+}

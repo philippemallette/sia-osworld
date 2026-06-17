@@ -1,0 +1,11 @@
+{
+  "profile_id": "osworld-pointer-target",
+  "name": "Pointer harness on an OSWorld subset",
+  "model": "claude-opus-4-7",
+  "provider_id": "anthropic",
+  "agent_reference": {
+    "source": "../harness/",
+    "entrypoint": "target_agent.py",
+    "carry_forward": true
+  }
+}

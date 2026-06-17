@@ -1,0 +1,2 @@
+# OSWorld ground-truth / private eval lives inside the osworld-pointer clone's VM
+# evaluators, not here. This directory exists to match SIA's task layout.

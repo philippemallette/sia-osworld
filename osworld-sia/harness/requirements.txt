@@ -1,0 +1,4 @@
+# The target agent (target_agent.py) is a thin runner that uses only the Python
+# standard library, so no extra packages are needed here. SIA installs this file
+# per generation; the heavy OSWorld + Pointer dependencies live in the separate
+# osworld-pointer clone's own environment (see ../README.md and ../.env.example).

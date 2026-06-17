@@ -1,0 +1,7 @@
+{
+  "profile_id": "osworld-meta",
+  "name": "OSWorld harness-improvement agent (OpenRouter via PydanticAI)",
+  "agent_impl": "pydantic-ai",
+  "model": "anthropic/claude-sonnet-4.6",
+  "provider_id": "openrouter"
+}

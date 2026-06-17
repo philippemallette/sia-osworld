@@ -1,0 +1,7 @@
+{
+  "profile_id": "osworld-meta-anthropic",
+  "name": "OSWorld harness-improvement agent (Claude direct)",
+  "agent_impl": "claude",
+  "model": "sonnet",
+  "provider_id": "anthropic"
+}
